@@ -27,7 +27,7 @@ File: [Question2.html](Question2.html)
 - [Question1.html](Question1.html)
 - [Question2.html](Question2.html)
 - [studentprofile.jpg](studentprofile.jpg) (image used in Question 1)
-- [course.jpg](course.png) (image used in Question 2)
+- [course.png](course.png) (image used in Question 2)
 
 ## Links
 - [K.R. Mangalam University](https://www.krmangalam.edu.in/)
